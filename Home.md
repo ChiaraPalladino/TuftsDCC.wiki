@@ -8,10 +8,10 @@ The goal of the Club is to get the members acquainted with available tools for t
 
 ## Tools
 
-Treebanking on Arethusa ()
-Textual alignment on Ugarit ()
-XML TEI editing with EpiDoc using Oxygen ()
-Named Entities annotation with Recogito () 
+* Treebanking on Arethusa (http://sites.tufts.edu/perseids/)
+* Textual alignment on Ugarit (http://ugarit.ialigner.com/)
+* XML TEI editing with EpiDoc using Oxygen (https://sourceforge.net/p/epidoc/wiki/Home/ ; https://www.oxygenxml.com/)
+* Named Entities annotation with Recogito (http://recogito.pelagios.org/) 
 
 ## Projects
 
