@@ -21,13 +21,13 @@ The goal of the Club is to get the members acquainted with available tools for t
 This repository is an early attempt of having a general publication platform, where the members of the club are enabled to contribute, modify and assemble their projects. It will collect and then display the resulting edited texts. 
 
 ## Members 
-Brian R. Clark 
-Mercedes A. Sisk 
-Jiyoung Song 
-Jeanna Cook 
-Jordan L. Hawkesworth 
-Roberto Barbiero 
-Huizhong Zheng
+* Brian R. Clark 
+* Mercedes A. Sisk 
+* Jiyoung Song 
+* Jeanna Cook 
+* Jordan L. Hawkesworth 
+* Roberto Barbiero 
+* Huizhong Zheng
 
 ## Contact 
 Chiara Palladino (chiara.palladino@tufts.edu) 
