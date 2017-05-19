@@ -6,6 +6,8 @@ The Digital Classics Club is the first attempt of establishing an active student
 
 The goal of the Club is to get the members acquainted with available tools for textual analysis and editing, gaining consistent experience in treebanking, text alignment, annotation of named entities, XML TEI foamtting. Every member chooses specific passages in Ancient Greek or Latin, which are analyzed and edited through each of these tools, in order to become familiar with a specific work at all levels. The final results are publicly available, and will be posted in this repository. 
 
+Face-to-face meetings: Fridays 10:00-12:00 at the Perseus Office in the basement of Eaton Hall
+
 ## Tools
 
 * Treebanking on Arethusa (http://sites.tufts.edu/perseids/)
@@ -13,21 +15,24 @@ The goal of the Club is to get the members acquainted with available tools for t
 * XML TEI editing with EpiDoc using Oxygen (https://sourceforge.net/p/epidoc/wiki/Home/ ; https://www.oxygenxml.com/)
 * Named Entities annotation with Recogito (http://recogito.pelagios.org/) 
 
-## Projects
-
+## Current Projects
+* Jiyoung Song, Diotima on Love, Plato's Apology
+* Jiyoung Song, Treebanking Eusebius of Caesarea, Ecclesiastical History  
+* Jordan Hawkesworth, Treebanking Plato's Apology 
+* Jordan Hawkesworth, Discovering syntactical similarities in Aristophanes' Frogs 
+* Mercedes Sisk, Mapping and geotagging Strabo's Crete (Geog. 10.4) 
+* Brian Clark, Referencing names in Homeric Epic 
+* Brian Clark, Digitally editing the Posthomerica of Quintus of Smyrna
+* Roberto Barbiero, Treebanking Euripides' Bacchae 
+* Drew Latimer, An integrated digital edition of the Papyrus of Antiphon's Apology (see also [Drew's Wordpress Blog](https://perimetastaseos.wordpress.com/2017/04/24/on-the-revolution/ )
+* Jeanna Cook, Egypt through Greek Eyes. An integrated High School Learning Environment for Herodotus' Egyptian Logos (see 
+[Jeanna's website here](https://mediakron.bc.edu/herodotus/home) )
+* Mercedes Sisk, Exploring Euripides' Alcestis 
+* Isabel L. Kreeger, A tale of two sisters. Sophocles' Antigone 1-99
 
 ## This repository 
 
 This repository is an early attempt of having a general publication platform, where the members of the club are enabled to contribute, modify and assemble their projects. It will collect and then display the resulting edited texts. 
-
-## Members 
-* Brian R. Clark 
-* Mercedes A. Sisk 
-* Jiyoung Song 
-* Jeanna Cook 
-* Jordan L. Hawkesworth 
-* Roberto Barbiero 
-* Huizhong Zheng
 
 ## Contact 
 Chiara Palladino (chiara.palladino@tufts.edu) 
