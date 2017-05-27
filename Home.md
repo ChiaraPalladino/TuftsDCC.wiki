@@ -4,7 +4,7 @@
 
 The Digital Classics Club is the first attempt of establishing an active student community focusing on creating real digital editions of classical texts with high level open source tools. It is mainly maintained by the students of the Survey of Greek Literature of the Academic Year 2016-2017 at the University of Tufts (Boston, MA), by Professor Gregory Crane and the Teaching Fellow Chiara Palladino. 
 
-The goal of the Club is to get the members acquainted with available tools for textual analysis and editing, gaining consistent experience in treebanking, text alignment, annotation of named entities, XML TEI foamtting. Every member chooses specific passages in Ancient Greek or Latin, which are analyzed and edited through each of these tools, in order to become familiar with a specific work at all levels. The final results are publicly available, and will be posted in this repository. 
+The goal of the Club is to get the members acquainted with available tools for textual analysis and editing, gaining consistent experience in treebanking, text alignment, annotation of named entities, XML TEI formatting. Every member chooses specific passages in Ancient Greek or Latin, which are analyzed and edited through each of these tools, in order to become familiar with a specific work at all levels. The final results are publicly available, and will be posted in this repository. 
 
 Face-to-face meetings: Fridays 10:00-12:00 at the Perseus Office in the basement of Eaton Hall
 
