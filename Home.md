@@ -28,7 +28,7 @@ Face-to-face meetings: Fridays 10:00-12:00 at the Perseus Office in the basement
 * Drew Latimer, [Antiphon, On the Revolution](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Drew-Latimer,-Antiphon's-%22On-the-Revolution%22) (see also [Drew's Wordpress Blog](https://perimetastaseos.wordpress.com/2017/04/24/on-the-revolution/ ) )
 * Jeanna Cook, [Egypt through Greek Eyes. An integrated High School Learning Environment for Herodotus' Egyptian Logos](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jeanna-Cook,-Egypt-through-Greek-Eyes) (see 
 [Jeanna's website here](https://mediakron.bc.edu/herodotus/home) )
-* Isabel L. Kreeger, A tale of two sisters. Sophocles' Antigone 1-99
+* Isabel L. Kreeger, [A tale of two sisters. Sophocles' Antigone 1-99](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Isabel-Kreeger,-A-tale-of-two-sisters)
 
 ## This repository 
 
