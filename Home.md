@@ -23,7 +23,7 @@ Face-to-face meetings: Fridays 10:00-12:00 at the Perseus Office in the basement
 * Mercedes "Sadie" Sisk, Mapping and geotagging Strabo's Crete (Geog. 10.4)
 * Mercedes "Sadie" Sisk, [Exploring Euripides' Alcestis](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Sadie-Sisk,-Euripides'-%22Alcestis%22)  
 * Brian Clark, Referencing names in Homeric Epic 
-* Brian Clark, Digitally editing the Posthomerica of Quintus of Smyrna
+* Brian Clark, [Achilles after Homer: Quintus of Smyrna's "Posthomerica"](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Brian-Clark,-Achilles-after-Homer:-Quintus-of-Smyrna's-Posthomerica)
 * Roberto Barbiero, Treebanking Euripides' Bacchae 
 * Drew Latimer, An integrated digital edition of the Papyrus of Antiphon's Apology (see also [Drew's Wordpress Blog](https://perimetastaseos.wordpress.com/2017/04/24/on-the-revolution/ ) )
 * Jeanna Cook, [Egypt through Greek Eyes. An integrated High School Learning Environment for Herodotus' Egyptian Logos](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jeanna-Cook,-Egypt-through-Greek-Eyes) (see 
