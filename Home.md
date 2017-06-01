@@ -16,7 +16,7 @@ Face-to-face meetings: Fridays 10:00-12:00 at the Perseus Office in the basement
 * Named Entities annotation with Recogito (http://recogito.pelagios.org/) 
 
 ## Current Projects
-* Jiyoung Song, Diotima on Love, Plato's Apology
+* Jiyoung Song, [Diotima on Love](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jiyoung-Song,-Diotima-on-Love-(Plato,-%22Symposium%22)) 
 * Jiyoung Song, Treebanking Eusebius of Caesarea, Ecclesiastical History  
 * Jordan Hawkesworth, Treebanking Plato's Apology 
 * Jordan Hawkesworth, Discovering syntactical similarities in Aristophanes' Frogs 
