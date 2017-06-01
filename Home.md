@@ -19,7 +19,7 @@ Face-to-face meetings: Fridays 10:00-12:00 at the Perseus Office in the basement
 * Jiyoung Song, [Diotima on Love](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jiyoung-Song,-Diotima-on-Love-(Plato,-%22Symposium%22)) 
 * Jiyoung Song, Treebanking Eusebius of Caesarea, Ecclesiastical History  
 * Jordan Hawkesworth, Treebanking Plato's Apology 
-* Jordan Hawkesworth, Discovering syntactical similarities in Aristophanes' Frogs 
+* Jordan Hawkesworth, [Discovering syntactical similarities in Aristophanes' Frogs](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jordan-Hawkesworth,-Discovering-syntactical-similarities-in-Aristophanes'-Frogs) 
 * Mercedes "Sadie" Sisk, Mapping and geotagging Strabo's Crete (Geog. 10.4)
 * Mercedes "Sadie" Sisk, [Exploring Euripides' Alcestis](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Sadie-Sisk,-Euripides'-%22Alcestis%22)  
 * Brian Clark, Referencing names in Homeric Epic 
