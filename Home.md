@@ -25,7 +25,7 @@ Face-to-face meetings: Fridays 10:00-12:00 at the Perseus Office in the basement
 * Brian Clark, Referencing names in Homeric Epic 
 * Brian Clark, [Achilles after Homer: Quintus of Smyrna's "Posthomerica"](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Brian-Clark,-Achilles-after-Homer:-Quintus-of-Smyrna's-Posthomerica)
 * Roberto Barbiero, Treebanking Euripides' Bacchae 
-* Drew Latimer, An integrated digital edition of the Papyrus of Antiphon's Apology (see also [Drew's Wordpress Blog](https://perimetastaseos.wordpress.com/2017/04/24/on-the-revolution/ ) )
+* Drew Latimer, [Antiphon, On the Revolution](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Drew-Latimer,-Antiphon's-%22On-the-Revolution%22) (see also [Drew's Wordpress Blog](https://perimetastaseos.wordpress.com/2017/04/24/on-the-revolution/ ) )
 * Jeanna Cook, [Egypt through Greek Eyes. An integrated High School Learning Environment for Herodotus' Egyptian Logos](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jeanna-Cook,-Egypt-through-Greek-Eyes) (see 
 [Jeanna's website here](https://mediakron.bc.edu/herodotus/home) )
 * Isabel L. Kreeger, A tale of two sisters. Sophocles' Antigone 1-99
