@@ -2,7 +2,7 @@
 
 ## Resources: 
 ### Treebanks: 
-* [Jordan's treebank](ttp://www.perseids.org/tools/arethusa/app/#/perseids?chunk=2&doc=46865) 
+* [Jordan's treebank](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=2&doc=46865) 
 * [Drew's treebanks](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=47531) 
 * [Jeanna's treebanks](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=47667) 
 
