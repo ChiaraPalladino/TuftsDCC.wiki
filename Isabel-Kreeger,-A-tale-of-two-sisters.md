@@ -2,8 +2,8 @@
 
 ## Resources
 ### Treebanks: 
-* Isabel's trees: http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=46491
-* Jeanna's trees:  http://sosol.perseids.org/sosol/publications/35845/treebank_cite_identifiers/47468/edit
+* [Isabel's trees](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=46491)
+* [Jeanna's trees](http://sosol.perseids.org/sosol/publications/35845/treebank_cite_identifiers/47468/edit)
 
 ### Alignments: 
 * Isabel's alignments: [1-38](http://sosol.perseids.org/alpheios/app/align-editsentence-perseids.xhtml?s=1&numSentences=1&doc=47427); [39-68](http://sosol.perseids.org/alpheios/app/align-editsentence-perseids.xhtml?s=1&numSentences=1&doc=47592) ; [69-99](http://sosol.perseids.org/alpheios/app/align-editsentence-perseids.xhtml?s=1&numSentences=1&doc=47602)
@@ -11,11 +11,11 @@
 
 ## Introduction
 
-In the time of the three great tragedians of the classical period, female characters rarely played the same role as men in theatre; they were side characters (like Agave in Euripides’ _Bacchae_), or, if they were main characters, they were villains (like Medea in _Medea_) or victims of constant misfortune not by their own hands (like Hecuba in _Hecuba_, of Cassandra in _Agamemnon_). This is where Antigone differs so greatly from other works of its time because it supplies two young women with some level of control over their lives and neither of them comes across as the villain. Antigone is portrayed as a headstrong character who will do everything within her power to abide by what she considers to be right, even going so far as to all but disown her sister. Ismene, on the other hand, is more understated, often being perceived as weak compared to her older sister, but is nonetheless a strong female character, abiding by the city laws despite pressure by Antigone.
+In the time of the three great tragediographers of the Classical period, female characters rarely played the same role as males in theatre; they were side characters (like Agave in Euripides’ _Bacchae_), or, if they were main characters, they were villains (like Medea in _Medea_) or victims of constant misfortune, not by their own hands (like Hecuba in _Hecuba_, of Cassandra in _Agamemnon_). This is where Antigone differs so greatly from other works of its time because it supplies two young women with some level of control over their lives and neither of them comes across as the villain. Antigone is portrayed as a headstrong character who will do everything within her power to abide by what she considers to be right, even going so far as to all but disown her sister. Ismene, on the other hand, is more understated, often being perceived as weak compared to her older sister, but is nonetheless a strong female character, abiding by the city laws despite pressure by Antigone.
 
 The first scene of _Antigone_ also differs from contemporary plays, being one of the only scenes that depicts a private conversation between sisters, or even two women of the same age and status. There are scenes between mother and daughter, lady and servant but not between sisters. Furthermore, the scene also shows the complete reversal of the relationship, with Antigone and Ismene going from a very close relationship to all but disowning each other due to their differing views. 
 
-It is impossible to know how Sophocles staged the play when it was performed, but it cannot be denied that it is still a key part of any play. However, many people simply read through the script, unable to visualize the actors going through it on stage, thus losing an invaluable insight into the characters and environment. Depending on how an actor performs any given line, a character can appear kind or manipulative, stupid or crafty. So much can be gleaned from the actions of a character on stage, and that is so easily lost when reading through a basic script. I believe that it is for this reason that Ismene is consistently called the weaker sister. In the script, I have endeavored to stage it in detail in a way that shows that, despite their different personalities, neither sister is the weaker one. 
+It is impossible to know how Sophocles staged the play when it was performed, but it cannot be denied that it is still a key part of any play. However, many people simply read through the script, unable to visualize the actors going through it on stage, thus losing an invaluable insight into the characters and environment. Depending on how an actor performs any given line, a character can appear almost manipulative, stupid or crafty. So much can be gleaned from the actions of a character on stage, and that is so easily lost when reading through a basic script. I believe that it is for this reason that Ismene is consistently called the weaker sister. In the script, I have endeavored to stage it in detail in a way that shows that, despite their different personalities, neither sister is the weaker one. 
 
 ## Characters 
 
@@ -23,19 +23,19 @@ There are some details about the characters that can simply not be seen from eit
 
 ## Relationships 
 
-While the main relationship featured in this scene is that of Antigone and Ismene, it is also possible to deduce some aspects of the sisters’ relationships with other characters, in particular, their two late brothers. For example, the fact that Antigone is desperate to bury Polyneices while Ismene refuses to help implies that Antigone was significantly closer to him than her sister, because it stands to reason that if Ismene were as close, she too would have been as determined. In one translation of Aeschylus’ play_ The Seven Against Thebes_, the stichomythia between Antigone and Ismene is translated where Antigone praises Polyneices while Ismene praises Eteocles:
+While the main relationship featured in this scene is that of Antigone and Ismene, it is also possible to deduce some aspects of the sisters’ relationships with other characters, in particular, their two late brothers. For example, the fact that Antigone is desperate to bury Polyneices, while Ismene refuses to help implies that Antigone was significantly closer to him than her sister, because it stands to reason that if Ismene were as close, she too would have been as determined. In one translation of Aeschylus’ play _The Seven Against Thebes_, the stichomythia between Antigone and Ismene is translated where Antigone praises Polyneices while Ismene praises Eteocles:
 
 > Antigone: Io, Io, of all men, most full of struggle, Polyneices, My lord…  
 > Ismene: Io, Io, lord of harsh, groaning evils, Eteocles, My ruler...
 
-Furthermore, the modern stage directions that are included close the play with Antigone following Polyneices’ corpse while Ismene follows Eteocles’. The suggest that the translators were of the same opinion: that Antigone was closer to Polyneices while Ismene was closer to Eteocles.
+Furthermore, the modern stage directions that are included close the play with Antigone following Polyneices’ corpse while Ismene follows Eteocles’. They suggest that the translators were of the same opinion: that Antigone was closer to Polyneices while Ismene was closer to Eteocles.
 
-It has been suggested that there is good reason for the sisters to be so close to their brothers. It was actually quite common for siblings to be extremely tightly knit due to how young women, particularly from nobility, were strictly segregated from men outside their immediate family. Brothers and sisters were known to be fiercely defensive of each other’s honor, and brother were expected to protect their sister’s from the abuse of other men, physical, sexual and verbal, and defend them from various charges. Similarly, once married, sisters’ husband were also expected to defend their brothers in law, and to neglect such a duty would be perceived as shameful.
+It has been suggested that there is good reason for the sisters to be so close to their brothers. It was actually quite common for siblings to be extremely tightly knit, due to how young women, particularly from nobility, were strictly segregated from men outside their immediate family. Brothers and sisters were known to be fiercely defensive of each other’s honor, and brothers were expected to protect their sisters from the abuse of other men, physical, sexual and verbal, and defend them from possible charges. Similarly, once married, sisters’ husbands were also expected to defend their brothers-in-law, and to neglect such a duty would be perceived as shameful.
 
 ## Antigone 1-99
 [Stage setup and starting positions](http://imgur.com/a/MKGst)
 
-_Ismene enters from stage left behind the wall, cautiously, looking around for Antigone. In the meantime, Antigone paces restlessly around the stage, obviously nervous. Ismene spots her sister and runs towards her. Antigone embraces Ismene, greeting her._
+_Ismene enters from the stage, left behind the wall, cautiously, looking around for Antigone. In the meantime, Antigone paces restlessly around the stage, obviously nervous. Ismene spots her sister and runs towards her. Antigone embraces Ismene, greeting her._
  
 Antigone: Dear Ismene, my sister from shared parents,  
 _(Antigone takes Ismene’s hand, leading her to the nearby bench, sitting down and encouraging her to sit beside her)(Ismene allows herself to be led, and sits beside her sister when invited)_
@@ -49,14 +49,14 @@ That the General has decreed to the whole city?
 Have you heard it? Or have you not noticed  
 How the evils befitting of enemies now march upon friends?  
 
-_(Ismene seems confused by her sisters question)_  
+_(Ismene seems confused by her sister's question)_  
 Ismene: Dear Antigone, no news had come to me  
-Either good nor bad since that time  
+Either good nor bad since the time  
 The two of us were robbed of our two brothers,  
 In one day, they died at each other's hand.  
 And since the Argive army fled under the cover  
 Of this past night, I've heard of nothing further,  
-Nothing of better fortune or of worse destruction  
+Nothing of better fortune or of worse destruction.  
 
 Antigone: I knew it well, which is why I sent for you to meet me  
 Here outside the courtyard gates, so that you alone might hear.  
@@ -119,7 +119,7 @@ And third, our two brothers on a single day,
 Such was their miserable fate, to share a common deed,  
 They slew each other at the same time with their own hand.  
 _(Ismene breaks down in tears, falling to her knees)_  
-_(Antigone flinches, her resolve wavering, but doesn't turn to face her sister)_  
+_(Antigone flinches at her wavering, but doesn't turn to face her sister)_  
 And now, we are alone and left behind, and think  
 Of how terribly we'll be destroyed if we go against  
 The laws decreed by the king or his power by force.  
@@ -218,7 +218,7 @@ Ismene reaches behind in search of Antigone, hoping for one last sign that she m
 
 
 ## Bibliography: 
-* Aeschylus, "The Seven Against Thebes", Trans. Anthony Hecht and Helen H Bacon. Complete Aeschylus. Volume II, Persians and Other Plays (Greek tragedy in new translations). Ed. Peter Burian, and Alan Shapiro. Oxford U Press, 2009.
-* Cox, Cheryl A. “Sibling Relationships” Household Interests: Property, Marriage Strategies, and Family Dynamics in Ancient Athens. Princeton, NJ: Princeton University Press, 1998. 
-* Glazebrook, Allison and Olson, Kelly. “Greek and Roman Marriage”. A Companion to Greek and Roman Sexualities. Ed. Thomas K. Hubbard. Hoboken: John Wiley & Sons Inc., 2014. 
-* Translation used for the alignments: Fagles, Robert. Sophocles - The Three Theban Plays: Antigone, Oedipus the King, Oedipus at Colonus. New York: Penguin Literature, 1984.  
+* Aeschylus, "The Seven Against Thebes", Trans. A. Hecht and H. H Bacon, In P. Burian and A. Shapiro (edd.), _Complete Aeschylus. Volume II, Persians and Other Plays (Greek tragedy in new translations)_. Oxford University Press, 2009.
+* C. A. Cox, “Sibling Relationships” Household Interests: Property, Marriage Strategies, and Family Dynamics in Ancient Athens. Princeton, NJ: Princeton University Press, 1998. 
+* A. Glazebrook and K. Olson, “Greek and Roman Marriage”, in T. K. Hubbard (ed.), _A Companion to Greek and Roman Sexualities_. Hoboken: John Wiley & Sons Inc., 2014. 
+* Translation used for the alignments: R. Fagles, _Sophocles - The Three Theban Plays: Antigone, Oedipus the King, Oedipus at Colonus._ New York: Penguin Literature, 1984.  
