@@ -3,21 +3,21 @@
 ## Resources
 
 ### Treebanks 
-* Jiyoung's Greek treebanks: http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=46517
-* Jiyoung's Latin treebanks: http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=46538
-* Brian's Greek treebanks: http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=47470
-* Sadie's Greek treebanks: http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=47493
+* [Jiyoung's Greek treebanks](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=46517)
+* [Jiyoung's Latin treebanks](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=46538)
+* [Brian's Greek treebanks](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=47470)
+* [Sadie's Greek treebanks](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=47493)
 
 ### Alignments 
-* Jiyoung's Greek-English Alignments: Nehamas and Woodruff translation http://ugarit.ialigner.com/text.php?id=2154 
-* Jiyoung's Greek-English Alignments: Jiyoung's translation http://ugarit.ialigner.com/text.php?id=2165
-* Jiyoung's Greek and Latin Alignments: Hirschig translation http://ugarit.ialigner.com/text.php?id=2155 
-* Brian's Greek-English Alignments (Nehamas and Woodruff translation): http://ugarit.ialigner.com/text.php?id=2239
-* Sadie's Greek-English Alignments (Nehamas and Woodruff translation): http://ugarit.ialigner.com/text.php?id=2284
+* Jiyoung's Greek-English Alignments: [Nehamas and Woodruff translation](http://ugarit.ialigner.com/text.php?id=2154)
+* Jiyoung's Greek-English Alignments: [Jiyoung's translation](http://ugarit.ialigner.com/text.php?id=2165)
+* Jiyoung's Greek and Latin Alignments: [Hirschig translation](http://ugarit.ialigner.com/text.php?id=2155) 
+* Brian's Greek-English Alignments: [Nehamas and Woodruff translation](http://ugarit.ialigner.com/text.php?id=2239)
+* Sadie's Greek-English Alignments: [Nehamas and Woodruff translation](http://ugarit.ialigner.com/text.php?id=2284)
 
 ## Commentary 
 
-Much of the scholarship on Plato’s Symposium has focused on the elusive character of Diotima and her famous speech, which is told in a series of questions and answers similar to the method of Socrates (Steadman x). Though many interpretations of the philosophical content of her speech exist, I have summarized a handful of varying interpretations to give the reader a (limited) overview of the current scholarship on Diotima’s speech. Diotima describes the ascent of a man from beholding beautiful bodies to beautiful customs to beautiful knowledge until he reaches the sight of absolute Beauty itself. Donald Levy views this progression as symbolizing a hierarchy, where the worth of the successive love object is inherently more valuable than the one preceding it, and therefore the ascent is a search for better things to love (285). 
+Much of the scholarship on Plato’s _Symposium_ has focused on the elusive character of Diotima and her famous speech, which is told in a series of questions and answers similar to the method of Socrates (Steadman). Though many interpretations of the philosophical content of her speech exist, I have summarized a handful of some of them, to give the reader a (though limited) overview of the current scholarship on Diotima’s speech. Diotima describes the ascent of a man from beholding beautiful bodies to beautiful customs to beautiful knowledge until he reaches the sight of absolute Beauty itself. Donald Levy views this progression as symbolizing a hierarchy, where the worth of the successive love object is inherently more valuable than the one preceding it, and therefore the ascent is a search for better things to love (285). 
 
 C. D. C. Reeve has a slightly different view. He states, “Her story is not about a lover who abandons the individual boys he loves, but about someone who comes to love boys correctly by coming to love something else as well” (xxxi). He calls the lover a philosopher, or more specifically, Socrates himself, who is essentially learning Plato’s theory of the Forms from Diotima (xxix). F. C. White also interprets the true lover as Socrates because of the philosopher’s goal of “furthering the moral goodness, the virtue, of others” (376). Diotima emphasizes that the one who beholds Beauty begets true virtue and could become immortal, and White claims that philosophical works and dialogues are the enduring works of virtue of a true lover (375-6). 
 
