@@ -3,14 +3,12 @@
 ## Resources 
 
 ### Treebanks
-* [Brian's treebanks](http://sosol.perseids.org/sosol/publications/34814/treebank_cite_identifiers/46643/edit)
-* [Jiyoung's treebanks](http://sosol.perseids.org/sosol/publications/35848/treebank_cite_identifiers/47470/edit)
-* Jeanna's treebanks: [1](http://sosol.perseids.org/sosol/publications/35818/treebank_cite_identifiers/47443/edit); [2](http://sosol.perseids.org/sosol/publications/35839/treebank_cite_identifiers/47462/edit); [3](http://sosol.perseids.org/sosol/publications/36072/treebank_cite_identifiers/47674/edit)
+* [Brian's treebanks](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=46643)
+* [Jiyoung's treebanks](http://www.perseids.org/tools/arethusa/app/#/perseids?chunk=1&doc=47197)
 
 ### Alignments (the links need to be updated) 
-* Brian's alignments: [Spanish-English-Greek](http://ugarit.ialigner.com/align.php?function=update&id=2188)
-* [Jiyoung's alignments](http://ugarit.ialigner.com/align.php?function=update&id=2239)
-* Jeanna's alignments: [1](http://ugarit.ialigner.com/align.php?function=update&id=2238); [2](http://ugarit.ialigner.com/align.php?function=update&id=2235) 
+* Brian's alignments: [Spanish-English-Greek](http://ugarit.ialigner.com/text.php?id=2188)
+* [Jiyoung's alignments](http://ugarit.ialigner.com/text.php?id=2163)
 
 ## Commentary
 
