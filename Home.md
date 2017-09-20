@@ -13,7 +13,7 @@ Face-to-face meetings: Fridays 10:00-12:00 at the Perseus Office in the basement
 
 Try attending the meetings, either in person or via Google Hangouts. Members of the Club will receive weekly updates through a mailing list. 
 If you want to truly contribute the Club, there is a few simple things that you should do in preparation for the new semester: 
-* Choose a text of your interest, or portion of text, in Greek or Latin. It can be picked from your Reading List, or be anything that you would like to read or analyze more in depth. 
+* Choose a text of your interest, or portion of text, in Greek or Latin (or any other ancient language!). It can be picked from your Reading List, or be anything that you would like to read or analyze more in depth. 
 * Focus on some research questions about that text: for example, its literary intent, its figures of speech, the ways the author uses syntax to convey the message, its characters, its usage of space, its relation with different translations into modern languages, etc. Accordingly, draw a short draft of your project. 
 * Have a look at the tools below. You will be required to use at least one of them in order to develop your project. 
 * During the weekly meetings, you will be able to work with the tools and test how they can contribute in finding the right answers to your research questions. 
