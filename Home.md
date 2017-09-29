@@ -25,6 +25,8 @@ If you want to truly contribute the Club, there is a few simple things that you 
 * Textual alignment on Ugarit (http://ugarit.ialigner.com/)
 * XML TEI editing with EpiDoc using Oxygen (https://sourceforge.net/p/epidoc/wiki/Home/ ; https://www.oxygenxml.com/)
 * Named Entities annotation with Recogito (http://recogito.pelagios.org/) 
+* The TEI XML Guidelines (http://www.tei-c.org/Guidelines/)
+* The EpiDoc Guidelines (http://www.stoa.org/epidoc/gl/latest/)
 
 ## Current Projects
 * Jiyoung Song, [Diotima on Love](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jiyoung-Song,-Diotima-on-Love-(Plato,-%22Symposium%22)) 
