@@ -21,7 +21,7 @@ If you want to truly contribute the Club, there is a few simple things that you 
 
 ## Tools
 
-* Treebanking on Arethusa (http://sites.tufts.edu/perseids/)
+* Treebanking on Arethusa (http://sites.tufts.edu/perseids/); the Treebanking Guidelines (https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md)
 * Textual alignment on Ugarit (http://ugarit.ialigner.com/)
 * XML TEI editing with EpiDoc using Oxygen (https://sourceforge.net/p/epidoc/wiki/Home/ ; https://www.oxygenxml.com/)
 * Named Entities annotation with Recogito (http://recogito.pelagios.org/) 
