@@ -19,7 +19,7 @@ If you want to truly contribute the Club, there is a few simple things that you 
 * During the weekly meetings, you will be able to work with the tools and test how they can contribute in finding the right answers to your research questions. 
 * At the end of the semester, you can write a short report about your results. It will be published on this Wiki page, together with links to your work. Your data will contribute instantly to the crowdsourced databases connected to each tool, and it will benefit other users who may be interested in the same texts! 
 
-## Tools
+## Tools: linguistic annotation and encoding
 
 * Treebanking on Arethusa (http://sites.tufts.edu/perseids/); the Treebanking Guidelines (https://github.com/PerseusDL/treebank_data/blob/master/AGDT2/guidelines/Greek_guidelines.md)
 * Textual alignment on Ugarit (http://ugarit.ialigner.com/)
@@ -27,6 +27,10 @@ If you want to truly contribute the Club, there is a few simple things that you 
 * Named Entities annotation with Recogito (http://recogito.pelagios.org/) 
 * The TEI XML Guidelines (http://www.tei-c.org/Guidelines/)
 * The EpiDoc Guidelines (http://www.stoa.org/epidoc/gl/latest/)
+
+## Resources
+
+* Scary DH-words Vademecum: [a short glossary of the most frequently used words in Digital Humanities](https://github.com/ChiaraPalladino/TuftsDCC/wiki/DH-words-vademecum)
 
 ## Current Projects
 * Jiyoung Song, [Diotima on Love](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jiyoung-Song,-Diotima-on-Love-(Plato,-%22Symposium%22)) 
