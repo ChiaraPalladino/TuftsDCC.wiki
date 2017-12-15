@@ -23,7 +23,12 @@ If you want to truly contribute the Club, there is a few simple things that you 
 
 * Scary DH-words Vademecum: [a short glossary of the most frequently used words in Digital Humanities](https://github.com/ChiaraPalladino/TuftsDCC/wiki/DH-words-vademecum)
 * The Digital Classics Wiki: [an always useful bibliographical research tool for digital projects, standards and tools in the Humanities](https://wiki.digitalclassicist.org/Main_Page)
-* Tools: [linguistic annotation](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Tools:-Annotation); [digital editing](); [network visualization](coming soon!); [geospatial visualization](coming soon!)
+
+## Tools
+* [Linguistic annotation](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Tools:-Annotation); 
+* [Digital editing](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Tools:-Digital-Editing); 
+* [Network visualization](coming soon!); 
+* [Geospatial visualization](coming soon!)
 
 ## Current Projects
 * Jiyoung Song, [Diotima on Love](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jiyoung-Song,-Diotima-on-Love-(Plato,-%22Symposium%22)) 
