@@ -27,7 +27,7 @@ If you want to truly contribute the Club, there is a few simple things that you 
 ## Tools
 * [Linguistic annotation](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Tools:-Annotation); 
 * [Digital editing](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Tools:-Digital-Editing); 
-* [Network visualization](coming soon!); 
+* [Network visualization](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Network-visualization); 
 * [Geospatial visualization](coming soon!)
 
 ## Current Projects
