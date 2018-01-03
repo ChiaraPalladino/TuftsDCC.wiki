@@ -44,6 +44,7 @@ If you want to truly contribute the Club, there is a few simple things that you 
 * Jeanna Cook, [Egypt through Greek Eyes. An integrated High School Learning Environment for Herodotus' Egyptian Logos](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jeanna-Cook,-Egypt-through-Greek-Eyes) (see 
 [Jeanna's website here](https://mediakron.bc.edu/herodotus/home) )
 * Isabel L. Kreeger, [A tale of two sisters. Sophocles' Antigone 1-99](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Isabel-Kreeger,-A-tale-of-two-sisters)
+* Glenn Maur, [Rediscovering Aesop in the Loqman Fables](http://ugarit.ialigner.com/userProfile.php?userid=72) 
 
 ## This repository 
 
