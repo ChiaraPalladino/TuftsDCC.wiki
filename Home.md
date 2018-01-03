@@ -28,7 +28,7 @@ If you want to truly contribute the Club, there is a few simple things that you 
 * [Linguistic annotation](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Tools:-Annotation); 
 * [Digital editing](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Tools:-Digital-Editing); 
 * [Network visualization](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Network-visualization); 
-* [Geospatial visualization](coming soon!)
+* [Geospatial visualization](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Tools:-Spatial-Visualization)
 
 ## Current Projects
 * Jiyoung Song, [Diotima on Love](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jiyoung-Song,-Diotima-on-Love-(Plato,-%22Symposium%22)) 
