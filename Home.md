@@ -6,8 +6,7 @@ The Digital Classics Club is the first attempt of establishing an active student
 
 The goal of the Club is to get the members acquainted with available digital tools for textual analysis and editing, gaining consistent experience in treebanking, text alignment, annotation of named entities, XML TEI formatting, and at the same time contributing significantly to existing databases of digital editions. Every member chooses specific passages in Ancient Greek or Latin, which are analyzed and edited through each of these tools, in order to become familiar with a specific work at all levels. The final results are publicly available, and will be posted in this repository. 
 
-Face-to-face meetings: Fridays 10:00-12:00 at the Perseus Office in the basement of Eaton Hall. 
-!Important! Hours of the meetings for Semesters in 2017-2018 are going to be announced. 
+Face-to-face meetings: Tuesdays 10:00 am - 12:00 am at the Perseus Office in the basement of Eaton Hall. 
 
 ## How to become a member
 
