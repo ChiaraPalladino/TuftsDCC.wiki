@@ -31,7 +31,7 @@ If you want to truly contribute the Club, there is a few simple things that you 
 
 ## Current Projects
 * Jiyoung Song, [Diotima on Love](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jiyoung-Song,-Diotima-on-Love-(Plato,-%22Symposium%22)) 
-* Jiyoung Song, Treebanking Eusebius of Caesarea, Ecclesiastical History  
+* Jiyoung Song, [Treebanking the Church History by Eusebius of Caesarea](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jiyoung-Song,-Treebanking-Eusebius-of-Caesarea,-Ecclesiastical-History)  
 * Jordan Hawkesworth, Treebanking Plato's Apology 
 * Jordan Hawkesworth, [Discovering syntactical similarities in Aristophanes' Frogs](https://github.com/ChiaraPalladino/TuftsDCC/wiki/Jordan-Hawkesworth,-Discovering-syntactical-similarities-in-Aristophanes'-Frogs) 
 * Mercedes "Sadie" Sisk, Mapping and geotagging Strabo's Crete (Geog. 10.4)
